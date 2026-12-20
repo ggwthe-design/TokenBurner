@@ -2,7 +2,7 @@
 
 ## 报告问题
 
-发现安全问题请勿直接开公开 issue，发邮件给维护者或在仓库开 Private security advisory。
+发现安全问题请勿直接开公开 issue，在仓库开 Private security advisory，或联系维护者。
 
 ## 本项目的已知风险
 
