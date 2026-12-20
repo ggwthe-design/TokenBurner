@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.spec
+build/
+.venv/
+venv/
+
+# 构建产物
+dist/
+
+# 本地配置 / 密钥
+config.json
+*.key
+.env
+
+# 编辑器
+.idea/
+.vscode/
